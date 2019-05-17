@@ -170,7 +170,7 @@ Some Savage Worlds settings provide edges or gear that increases your wild die s
 
 | roll         | result                                          |
 |--------------|-------------------------------------------------|
-| `:r w10w6`   | `@you rolled 22  :::  (w10w6 [5,6,3] = 9)`      |
+| `:r w10w6`   | `@you rolled 22  :::  (w10w6 [7,6,3] = 9)`      |
 | `:r w4w8`    | `@you rolled 14  :::  (w6w6 [4,3,6] = 7)`       |
 
 ### Multiple Rolls
@@ -218,8 +218,8 @@ You can tag each roll in a multi-roll command:
 | `3p6t4!`    | 3     | p       | 6     | t4     | !                  |          | roll a pool of 3d6, counting 4 or higher as a hit, exploding on 6 |
 | `4f`        | 4     | f       | [3]   |        |                    |          | roll 4 fate dice |
 | `f`         | [4]   | f       | [3]   |        |                    |          | roll fate dice, defaulting to 4 dice |
-| `w8`        | [1]   | w       | 8     |        |                    |          | roll a d8 and a d4 wild die, both exploding |
-| `w8w6`      | [1]   | w       | 8     |        | w6                 |          | roll a d8 and a d6 wild die, both exploding |
+| `w8`        | [1]   | w       | 8     |        |                    |          | roll a d8 and a d6 wild die, both exploding |
+| `w8w6`      | [1]   | w       | 8     |        | w8                 |          | roll a d8 and a d8 wild die, both exploding |
 
 |            | required  | value                | description |
 |------------|-----------|----------------------|-------------|
